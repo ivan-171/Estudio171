@@ -1,2 +1,2 @@
-# Estudio171
-Sala de juegos y catálogo de proyectos publicados de Estudio 171.
+# Estudio 171 — Catálogo 1.0
+Portada local de juegos públicos del estudio. Inventario procedente de API pública GitHub del 1 de enero de 2027: 29 repositorios con Pages, 28 incluidos; el proyecto personal se excluyó intencionadamente. Los 28 enlaces respondieron HTTP 200 al comprobarlos. Los números de versión solo se muestran cuando se conocen; ausencia no implica falta de actualizaciones. Acceso directo a juego/código, búsqueda por nombre/género, filtros, favoritos persistentes locales, portada del proyecto estrella. No recoge datos ni altera otros repositorios. 

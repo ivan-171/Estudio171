@@ -30,15 +30,15 @@
     "id": "CronicasDeBrumaria",
     "name": "Crónicas de Brumaria",
     "genre": "Simulación",
-    "version": "1.1",
+    "version": "1.2",
     "status": "En desarrollo",
     "desc": "Simulación medieval original con mundo persistente.",
     "url": "https://ivan-171.github.io/CronicasDeBrumaria/",
     "repo": "https://github.com/ivan-171/CronicasDeBrumaria",
     "pushed": "2027-01-01",
     "art": "cover-CronicasDeBrumaria.webp",
-    "qa": "1.1: campaña completa en Chrome móvil/escritorio, 1.200 recorridos comparativos. Próximo: arte Blender.",
-    "artSource": "captura"
+    "qa": "1.2: cinco dioramas originales Blender, 20 variantes según hambruna/huerto; motor y guardados preservados.",
+    "artSource": "arte"
   },
   {
     "id": "PokeMini",

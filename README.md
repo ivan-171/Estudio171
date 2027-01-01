@@ -6,3 +6,5 @@ Arte original reutilizado de los propios proyectos existentes (atlas Brumaria y 
 24 recortes de capturas reales y 4 recursos gráficos de los proyectos (2 ilustraciones, 2 iconos), todas en WebP con carga diferida. Los originales de las capturas no se publican. Fuentes: cover_manifest.json.
 
 Actualización 1.1.1 de catálogo: Crónicas de Brumaria 1.2 incorpora su diorama original Blender; 23 capturas y 5 recursos de arte/iconos.
+
+Actualización 1.1.2 de catálogo: Crónicas de Brumaria 1.3, consejo regional opcional después de la carta. Misma portada original.

@@ -8,7 +8,8 @@
     "desc": "Casos detectivescos e investigación.",
     "url": "https://ivan-171.github.io/Crimely/",
     "repo": "https://github.com/ivan-171/Crimely",
-    "pushed": "2027-01-01"
+    "pushed": "2027-01-01",
+    "qa": "4.1.1 publicada. Iteraciones en pausa."
   },
   {
     "id": "PozueloOfClans",
@@ -30,7 +31,9 @@
     "desc": "Simulación medieval original con mundo persistente.",
     "url": "https://ivan-171.github.io/CronicasDeBrumaria/",
     "repo": "https://github.com/ivan-171/CronicasDeBrumaria",
-    "pushed": "2027-01-01"
+    "pushed": "2027-01-01",
+    "art": "brumaria-cover.svg",
+    "qa": "1.1: campaña completa en Chrome móvil/escritorio, 1.200 recorridos comparativos. Próximo: arte Blender."
   },
   {
     "id": "PokeMini",
@@ -41,7 +44,9 @@
     "desc": "Combate automático, mazos, ligas y copas.",
     "url": "https://ivan-171.github.io/PokeMini/",
     "repo": "https://github.com/ivan-171/PokeMini",
-    "pushed": "2027-01-01"
+    "pushed": "2027-01-01",
+    "art": "pokemini-cover.svg",
+    "qa": "16.5: 80 suites automáticas, partida 2–0, guardados de Elo y copas."
   },
   {
     "id": "PokeGolpe",
@@ -118,7 +123,8 @@
     "desc": "100 cartones; supervivencia sin dinero real.",
     "url": "https://ivan-171.github.io/BingoBattleRoyale/",
     "repo": "https://github.com/ivan-171/BingoBattleRoyale",
-    "pushed": "2026-12-25"
+    "pushed": "2026-12-25",
+    "qa": "1.2: simulaciones de equilibrio y partidas de navegador."
   },
   {
     "id": "LudusMaximus",
